@@ -1,104 +1,199 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Eugen Vucelić</title>
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <meta name="description" content="Data science master's student at FER, Zagreb, and AI research intern at Infobip. Projects, some of them live.">
+  <link rel="canonical" href="https://eugen-vucelic.from.hr/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://eugen-vucelic.from.hr/">
+  <meta property="og:title" content="Eugen Vucelić">
+  <meta property="og:description" content="Data science master's student at FER, Zagreb, and AI research intern at Infobip. Projects, some of them live.">
+  <meta property="og:image" content="https://eugen-vucelic.from.hr/img/preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  
-  <style>
-    body { font-family: 'Inter', sans-serif; }
-    .mono { font-family: 'JetBrains Mono', monospace; }
-    
-    #terminal-output::-webkit-scrollbar { display: none; }
-    #terminal-output { -ms-overflow-style: none; scrollbar-width: none; }
-  </style>
+  <link rel="stylesheet" href="style.css">
+  <script src="live.js" defer></script>
 </head>
-<body class="bg-zinc-50 text-zinc-900 antialiased p-4 md:p-8 md:py-12">
-
-  <main class="max-w-5xl mx-auto border border-zinc-300 bg-white shadow-sm">    
-    <header class="border-b border-zinc-300 p-8 md:p-12 flex flex-col md:flex-row md:items-end justify-between gap-6">
-      <div>
-        <h1 class="text-3xl font-medium tracking-tight">Eugen Vucelić</h1>
-        <p class="mono text-xs text-zinc-500 mt-3 uppercase tracking-wider">AI Research Intern @ Infobip | Data Science Student @ FER</p>
-      </div>
-      <div class="flex flex-col md:items-end gap-4">
-        <div class="mono text-xs text-zinc-500 md:text-right space-y-1.5">
-          <p>LOC: Zagreb, HR</p>
-          <p>UPDATED: Aug 2026</p>
-        </div>
-      </div>
-    </header>
-
-    <div class="p-8 md:p-12">
-      
-      <section class="grid grid-cols-1 md:grid-cols-[160px_1fr] gap-6 md:gap-12 mb-20">
-        <div class="mono text-xs text-zinc-400 pt-1 tracking-wider">
-          [01] OVERVIEW
-        </div>
-        <div class="text-lg leading-relaxed text-zinc-800">
-          Hi there, I am a data science student studying at the Faculty of Electrical Engineering and Computing in Zagreb, one of the top universities in the country, currently working as an AI Research Intern at Infobip. I am passionate about all things data related and full stack development to bring the data to life. All throughout my studies, I have been doing various things on the side, from projects to work experiences and volunteering, so take a look by using the terminal below!
-        </div>
-      </section>
-
-      <section class="grid grid-cols-1 md:grid-cols-[160px_1fr] gap-6 md:gap-12 mb-20">
-        <div class="mono text-xs text-zinc-400 pt-1 tracking-wider">
-          [02] TERMINAL
-        </div>
-        
-        <div class="w-full">
-          <div class="bg-zinc-950 text-zinc-300 p-6 rounded-sm font-mono text-sm md:text-base leading-relaxed overflow-hidden h-[360px] flex flex-col cursor-text shadow-inner" onclick="document.getElementById('term-input').focus()">
-            
-            <div id="terminal-output" class="flex-grow overflow-y-auto space-y-1.5 mb-3">
-              <div class="text-zinc-500 mb-3">Last login: <span id="login-time"></span> on ttys000</div>
-              <div><span class="text-emerald-500">eugen@portfolio</span><span class="text-zinc-500">:~</span>$ Type 'help' to see available commands.</div>
-            </div>
-
-            <div class="flex items-center gap-2 shrink-0">
-              <span class="text-emerald-500">eugen@portfolio</span><span class="text-zinc-500">:~</span>$
-              <input type="text" id="term-input" class="bg-transparent border-none outline-none text-zinc-100 flex-grow w-full focus:ring-0" spellcheck="false" autocomplete="off">
-            </div>
-
-          </div>
-          <div class="mono text-[11px] text-zinc-400 mt-3 uppercase tracking-wide">
-            HINT: Try typing "ls" then "cat experience.md"
-          </div>
-        </div>
-      </section>
-
-      <section class="grid grid-cols-1 md:grid-cols-[160px_1fr] gap-6 md:gap-12 mb-20">
-        <div class="mono text-xs text-zinc-400 pt-1 tracking-wider">
-          [03] OUTPUT
-        </div>
-        
-        <div id="log-content" class="w-full text-zinc-800 text-base">
-          <span class="text-zinc-400 italic font-mono text-sm">// Awaiting terminal command... (e.g., cat projects.md)</span>
-        </div>
-      </section>
-
-      <section class="grid grid-cols-1 md:grid-cols-[160px_1fr] gap-6 md:gap-12">
-        <div class="mono text-xs text-zinc-400 pt-1 tracking-wider">
-          [04] REFS
-        </div>
-        <div class="flex flex-col gap-3">
-          <a href="https://github.com/evucelic" target="_blank" rel="noopener noreferrer" class="text-base font-medium text-zinc-800 hover:text-emerald-600 transition-colors w-fit border-b border-zinc-200 hover:border-emerald-600 pb-0.5">
-            GitHub ↗
-          </a>
-          <a href="https://linkedin.com/in/eugen-vucelic/" target="_blank" rel="noopener noreferrer" class="text-base font-medium text-zinc-800 hover:text-emerald-600 transition-colors w-fit border-b border-zinc-200 hover:border-emerald-600 pb-0.5">
-            LinkedIn ↗
-          </a>
-          <a href="mailto:vuceliceugen@gmail.com" class="text-base font-medium text-zinc-800 hover:text-emerald-600 transition-colors w-fit border-b border-zinc-200 hover:border-emerald-600 pb-0.5">
-            Email ↗
-          </a>
-        </div>
-      </section>
-
+<body>
+<main>
+  <header>
+    <div>
+      <h1>Eugen Vucelić</h1>
+      <p class="mono role">AI Research Intern @ Infobip<br>Data Science Student @ FER, Zagreb</p>
     </div>
-  </main>
+    <nav class="mono" aria-label="Contact">
+      <a href="https://github.com/evucelic">GitHub</a>
+      <a href="https://linkedin.com/in/eugen-vucelic/">LinkedIn</a>
+      <a href="mailto:vuceliceugen@gmail.com">Email</a>
+    </nav>
+  </header>
 
-  <script src="terminal.js" defer></script>
+  <section class="intro">
+    <p>I'm doing a master's in data science at FER in Zagreb and working on agents at Infobip. Outside of that I build tools for things I do anyway, like investing and studying Japanese, and run them on my own server.</p>
+  </section>
+
+  <section aria-labelledby="running">
+    <h2 id="running" class="mono">[Running now]</h2>
+    <div>
+      <article class="project">
+        <h3>macro-portfolio-dashboard</h3>
+        <p>Before every ETF buy I used to check the same few numbers in five tabs. This puts them in one Telegram Mini App next to my Interactive Brokers account, and messages me when something moves.</p>
+        <p>The demo has real market data and an invented account. The real one only opens with launch data Telegram has signed for me, and its container has no internet access.</p>
+        <p class="links mono"><a href="https://demo.eugen-vucelic.from.hr/">Open the demo</a><a href="https://github.com/evucelic/macro-portfolio-dashboard">Source</a></p>
+        <a class="shots" href="https://demo.eugen-vucelic.from.hr/">
+          <img src="img/home.webp" width="500" height="735" alt="Home tab of the demo: account value over a year, and what to buy next">
+          <img src="img/portfolio.webp" width="500" height="735" alt="Portfolio tab of the demo: value against money paid in, and each fund" loading="lazy">
+        </a>
+      </article>
+
+      <article class="project">
+        <h3>ankiautomate</h3>
+        <p>Makes Japanese flashcards from a word or a grammar point, with readings, audio and example sentences. Every morning its Telegram bot sends me two words from my Anki decks, each in a real passage from the news or a blog.</p>
+        <p class="links mono"><a href="https://github.com/evucelic/ankiautomate">Source</a></p>
+        <div id="anki" hidden>
+          <h4 class="mono">Today's words</h4>
+          <div id="words"></div>
+          <h4 class="mono" id="reviews-title">Reviews</h4>
+          <div class="year"><div id="reviews" role="img" aria-labelledby="reviews-title reviews-total"></div></div>
+          <p class="mono note" id="reviews-total"></p>
+        </div>
+      </article>
+
+      <article class="project">
+        <h3>The server</h3>
+        <p>Both run on one small Ubuntu server, with Caddy in front. GitHub Actions deploys each push and rolls it back if a health check fails, backups are encrypted every night, and a Telegram bot tells me when something breaks.</p>
+      </article>
+    </div>
+  </section>
+
+  <section aria-labelledby="projects">
+    <h2 id="projects" class="mono">[Research and coursework]</h2>
+    <div class="list">
+      <article>
+        <span class="mono when">2025 - now</span>
+        <div><h3><a href="https://github.com/evucelic/Diplomski-Projekt">Synthetic financial data</a></h3>
+        <p>My master's project. I'm working on deep generative models for synthetic financial data, with the goal of generating data that is useful enough for analysis and stress testing, not just visually similar.</p>
+        <p class="mono stack">PyTorch, HMM, VAE</p></div>
+      </article>
+      <article>
+        <span class="mono when">2025</span>
+        <div><h3><a href="https://github.com/evucelic/HMM-Market-Regime-Estimation">HMM Market Regime Estimation</a></h3>
+        <p>My bachelor's thesis. I used hidden Markov models to estimate market regimes and test whether regime-aware portfolio decisions can hold up better than simpler baselines.</p>
+        <p class="mono stack">Python, HMM, time series</p></div>
+      </article>
+      <article>
+        <span class="mono when">2025</span>
+        <div><h3><a href="https://github.com/evucelic/FaksFit">FaksFit</a></h3>
+        <p>A team project that makes PE course administration easier for students. I worked on the backend, database design, and deployment.</p>
+        <p class="mono stack">Spring Boot, React, PostgreSQL, Docker</p></div>
+      </article>
+      <article>
+        <span class="mono when">2025</span>
+        <div><h3><a href="https://github.com/evucelic/Early-Predictors-For-Success">Early Predictors for Student Success</a></h3>
+        <p>Replicating and reinterpreting an academic paper on student success prediction.</p>
+        <p class="mono stack">Python, scikit-learn</p></div>
+      </article>
+      <article>
+        <span class="mono when">2024 - 2025</span>
+        <div><h3><a href="https://github.com/evucelic/EQ-Performance-Backtesting">EQ Performance Backtesting</a></h3>
+        <p>Backtested a Black-Litterman style portfolio model on historical US stock data.</p>
+        <p class="mono stack">Python, pandas, NumPy</p></div>
+      </article>
+      <article>
+        <span class="mono when">2024</span>
+        <div><h3><a href="https://github.com/evucelic/Music-Mental-Health-Analysis">Music &amp; Mental Health Analysis</a></h3>
+        <p>The relationship between music preferences and mental health indicators, in R.</p>
+        <p class="mono stack">R, statistics</p></div>
+      </article>
+      <article>
+        <span class="mono when">2023 - now</span>
+        <div><h3>Advent of Code <a href="https://github.com/evucelic/AOC25">2025</a> <a href="https://github.com/evucelic/AOC24">2024</a> <a href="https://github.com/evucelic/AOC23">2023</a></h3>
+        <p>Three years of solutions in Python.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <section aria-labelledby="experience">
+    <h2 id="experience" class="mono">[Experience]</h2>
+    <div class="list">
+      <article>
+        <span class="mono when">Jul 2026 - now</span>
+        <div><h3>Infobip, AI Research Intern</h3>
+        <p>Working on applied AI research, exploring and prototyping approaches around agents and agentic systems.</p></div>
+      </article>
+      <article>
+        <span class="mono when">Nov 2025 - Jun 2026</span>
+        <div><h3>Vicuna, ML &amp; Full Stack Developer</h3>
+        <p>Worked on real-time crypto data systems, internal dashboards, and ML experiments around trading signals. Most of the work sat somewhere between data engineering, backend development, and applied machine learning.</p></div>
+      </article>
+      <article>
+        <span class="mono when">Feb 2025 - Nov 2025</span>
+        <div><h3>Ericsson Nikola Tesla, Software Developer</h3>
+        <p>Python backend development on internal tools and a global product in network security, privacy, and compliance. Mostly FastAPI work, production features, tests, bug fixes, and a lot of learning inside a large existing codebase.</p></div>
+      </article>
+      <article>
+        <span class="mono when">2024</span>
+        <div><h3>Academies at TIS Grupa and Interkapital</h3>
+        <p>At TIS I worked with Java and Spring, while at Interkapital I got hands-on exposure to valuation, Bloomberg terminals, and financial analysis.</p></div>
+      </article>
+      <article>
+        <span class="mono when">Late 2023</span>
+        <div><h3>KOREQT, Data Processing Assistant</h3>
+        <p>Started with repetitive Excel and CMS work, then automated a good part of it with Python scripts.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <section aria-labelledby="education">
+    <h2 id="education" class="mono">[Education]</h2>
+    <div class="list">
+      <article>
+        <span class="mono when">2025 - now</span>
+        <div><h3>Master's in Data Science, FER</h3>
+        <p>Machine learning, statistical modelling, and financial time series.</p></div>
+      </article>
+      <article>
+        <span class="mono when">2022 - 2025</span>
+        <div><h3>Bachelor's in Computing, FER</h3>
+        <p>Software engineering, algorithms, probability, statistics, and applied machine learning.</p></div>
+      </article>
+      <article>
+        <span class="mono when">2018 - 2022</span>
+        <div><h3>V. Gimnazija, Zagreb</h3>
+        <p>Math and science focused high school.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <section aria-labelledby="skills">
+    <h2 id="skills" class="mono">[Skills]</h2>
+    <div class="list">
+      <article><h3 class="mono when">Languages</h3><p>Python (main), SQL, R, Java, C/C++</p></article>
+      <article><h3 class="mono when">Frameworks</h3><p>FastAPI, Django, PyTorch, pandas, NumPy, scikit-learn, Next.js, Spring Boot</p></article>
+      <article><h3 class="mono when">Tools</h3><p>PostgreSQL, Docker, Git, Linux, pytest, Postman, Wireshark, AWS EC2</p></article>
+    </div>
+  </section>
+
+  <section aria-labelledby="volunteering" class="last">
+    <h2 id="volunteering" class="mono">[Volunteering]</h2>
+    <div class="list">
+      <article>
+        <span class="mono when">2023 - now</span>
+        <div><h3>KSET, Head of Disco Section</h3>
+        <p>I run the Disco section, help organise events, and coordinate the people and logistics around it.</p></div>
+      </article>
+      <article>
+        <span class="mono when">2023 - 2025</span>
+        <div><h3>Financial Club</h3>
+        <p>Tracked portfolio performance, built reports and visuals in Excel and Power BI, and worked on portfolio optimisation problems.</p></div>
+      </article>
+    </div>
+  </section>
+</main>
 </body>
 </html>
