@@ -34,26 +34,26 @@
   </header>
 
   <section class="intro">
-    <p>I'm doing a master's in data science at FER in Zagreb and working on agents at Infobip. Outside of that I build tools for things I do anyway, like investing and studying Japanese, and run them on my own server.</p>
+    <p>I'm doing a master's in data science at FER in Zagreb and working on agents at Infobip. Outside of that I build tools for things I do anyway, like investing and studying Japanese.</p>
   </section>
 
-  <section aria-labelledby="running">
-    <h2 id="running" class="mono">[Running now]</h2>
+  <section aria-labelledby="projects">
+    <h2 id="projects" class="mono">[Projects]</h2>
     <div>
       <article class="project">
         <h3>macro-portfolio-dashboard</h3>
-        <p>Before every ETF buy I used to check the same few numbers in five tabs. This puts them in one Telegram Mini App next to my Interactive Brokers account, and messages me when something moves.</p>
-        <p>The demo has real market data and an invented account. The real one only opens with launch data Telegram has signed for me, and its container has no internet access.</p>
-        <p class="links mono"><a href="https://demo.eugen-vucelic.from.hr/">Open the demo</a><a href="https://github.com/evucelic/macro-portfolio-dashboard">Source</a></p>
-        <a class="shots" href="https://demo.eugen-vucelic.from.hr/">
-          <img src="img/home.webp" width="500" height="735" alt="Home tab of the demo: account value over a year, and what to buy next">
-          <img src="img/portfolio.webp" width="500" height="735" alt="Portfolio tab of the demo: value against money paid in, and each fund" loading="lazy">
-        </a>
+        <p>Personal dashboard for my ETF portfolio and a few market indicators, as a Telegram Mini App. The demo runs on made-up data.</p>
+        <p class="links mono"><a class="button" href="/macro-portfolio-dashboard/">Try the demo</a><a href="https://github.com/evucelic/macro-portfolio-dashboard">Source</a></p>
+        <div class="window">
+          <p class="mono"><span>Live demo, click around</span><a href="/macro-portfolio-dashboard/">Open full page</a></p>
+          <iframe src="/macro-portfolio-dashboard/" title="Demo of the dashboard" loading="lazy"></iframe>
+        </div>
+        <a class="shot" href="/macro-portfolio-dashboard/"><img src="img/home.webp" width="780" height="1520" alt="Home tab of the dashboard" loading="lazy"></a>
       </article>
 
       <article class="project">
         <h3>ankiautomate</h3>
-        <p>Makes Japanese flashcards from a word or a grammar point, with readings, audio and example sentences. Every morning its Telegram bot sends me two words from my Anki decks, each in a real passage from the news or a blog.</p>
+        <p>App for making Japanese Anki cards from a word or a grammar point, with furigana, audio and example sentences. Its Telegram bot sends me two words from my decks every morning, each with a passage from the news or a blog.</p>
         <p class="links mono"><a href="https://github.com/evucelic/ankiautomate">Source</a></p>
         <div id="anki" hidden>
           <h4 class="mono">Today's words</h4>
@@ -62,11 +62,6 @@
           <div class="year"><div id="reviews" role="img" aria-labelledby="reviews-title reviews-total"></div></div>
           <p class="mono note" id="reviews-total"></p>
         </div>
-      </article>
-
-      <article class="project">
-        <h3>The server</h3>
-        <p>Both run on one small Ubuntu server, with Caddy in front. GitHub Actions deploys each push and rolls it back if a health check fails, backups are encrypted every night, and a Telegram bot tells me when something breaks.</p>
       </article>
     </div>
   </section>
@@ -102,8 +97,8 @@
     </div>
   </section>
 
-  <section aria-labelledby="projects">
-    <h2 id="projects" class="mono">[Research and coursework]</h2>
+  <section aria-labelledby="coursework">
+    <h2 id="coursework" class="mono">[Research and coursework]</h2>
     <div class="list">
       <article>
         <span class="mono when">2025 - now</span>

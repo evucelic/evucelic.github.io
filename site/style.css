@@ -27,9 +27,13 @@ section h2 { padding-top: 3px; }
 .project h3 { font-size: 22px; letter-spacing: -.01em; }
 .project p { margin-top: 12px; max-width: 40em; }
 .links { display: flex; gap: 20px; font-size: 14px; }
-.shots { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; max-width: 620px; margin-top: 28px; }
-.shots img { display: block; width: 100%; height: auto; border: 1px solid var(--edge); transition: border-color .15s ease-out; }
-.shots:hover img { border-color: var(--quiet); }
+.links { align-items: center; }
+.button { padding: 8px 16px; background: var(--accent); color: #fff; text-decoration: none; transition: background .15s ease-out; }
+.button:hover { background: var(--ink); color: #fff; }
+.window { max-width: 640px; margin-top: 28px; border: 1px solid var(--edge); box-shadow: 0 12px 32px rgb(0 0 0 / .08); }
+.window p { display: flex; justify-content: space-between; margin: 0; max-width: none; padding: 10px 16px; font-size: 13px; background: #fafafa; border-bottom: 1px solid var(--edge); }
+.window iframe { display: block; width: 100%; height: 640px; border: 0; }
+.shot { display: none; }
 
 #anki h4 { margin-top: 32px; }
 #words { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 12px; }
@@ -61,7 +65,8 @@ section h2 { padding-top: 3px; }
   section { grid-template-columns: minmax(0, 1fr); gap: 20px; padding: 0 20px; margin-top: 56px; }
   .intro { margin-top: 32px; } .intro p { grid-column: 1; font-size: 18px; }
   #words { grid-template-columns: 1fr; }
-  .shots { gap: 10px; }
+  .window { display: none; }
+  .shot { display: block; margin-top: 24px; } .shot img { display: block; width: 100%; height: auto; border: 1px solid var(--edge); }
   .list article { grid-template-columns: 1fr; gap: 2px; }
   .last { padding-bottom: 32px; }
 }
