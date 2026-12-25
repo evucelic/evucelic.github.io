@@ -1,0 +1,7 @@
+# Monthly updates to the pinned actions, each a week old at least.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: monthly }
+    cooldown: { default-days: 7 }
