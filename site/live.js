@@ -14,7 +14,7 @@ const plural = (n, noun) => `${n.toLocaleString('en-GB')} ${noun}${n === 1 ? '' 
 function word(w) {
   const card = element('div', {},
     element('div', { className: 'word', lang: 'ja', textContent: w.word }),
-    element('p', {}, element('span', { lang: 'ja', textContent: w.reading }), ` · ${gloss(w.meaning)}`));
+    element('p', {}, element('span', { className: 'reading', lang: 'ja', textContent: w.reading }), gloss(w.meaning)));
   if (w.passage && /^https?:\/\//.test(w.url)) {
     card.append(
       element('blockquote', { lang: 'ja', textContent: w.passage }),
