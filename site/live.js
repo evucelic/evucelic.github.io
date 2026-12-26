@@ -1,4 +1,4 @@
-// Today's words and a year of reviews, from my Anki bot. The block stays hidden if the bot does not answer.
+// words and reviews from my Anki bot, hidden if it doesn't answer
 const WIDGET = 'https://anki.eugen-vucelic.from.hr/widget';
 const anki = fetch(WIDGET, { signal: AbortSignal.timeout(8000) }).then((r) => (r.ok ? r.json() : Promise.reject(new Error(r.status))));
 
@@ -7,7 +7,7 @@ const element = (tag, props = {}, ...children) => {
   e.append(...children);
   return e;
 };
-// A dictionary entry's first few senses: "1. close (e.g. friend); familiar; friendly" as "close (e.g. friend); familiar".
+// the first two meanings
 const gloss = (meaning) => meaning.replace(/^1\. /, '').split(/ 2\. |; /).slice(0, 2).join('; ');
 const plural = (n, noun) => `${n.toLocaleString('en-GB')} ${noun}${n === 1 ? '' : 's'}`;
 
@@ -27,7 +27,7 @@ const LEVELS = [1, 40, 100, 180];
 
 function reviews(board) {
   const counts = board.year ? board.year.reviews : board.days;
-  // Anki's day ends at 4 in the morning.
+  // Anki's day ends at 4:00
   const today = new Date(Date.now() - 4 * 3600e3);
   const dayAt = (i) => new Date(today.getFullYear(), today.getMonth(), today.getDate() - (counts.length - 1 - i));
   const grid = document.getElementById('reviews');
